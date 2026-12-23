@@ -1,0 +1,24 @@
+{
+  "name": "claude-open-source-tool",
+  "version": "1.0.0",
+  "description": "A sample open source project for the Claude open source program",
+  "main": "index.js",
+  "bin": {
+    "cost": "bin/cost.js"
+  },
+  "scripts": {
+    "start": "node bin/cost.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cli",
+    "opensource",
+    "example"
+  ],
+  "author": "CogitoErgoSum01",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CogitoErgoSum01/claude-open-source-tool.git"
+  }
+}
